@@ -1,10 +1,10 @@
 # Analytics Plugin
 
-Add Matomo, Fathom, Plausible, Privatus Analytics, or Google Analytics to your website with this simple plugin.
+Add Matomo, Fathom, Plausible, Privatus Analytics, Lomen Analytics, or Google Analytics to your website with this simple plugin.
 
 ![Screenshot of Matomo Analytics](media/live/matomo.png){.center loading="lazy" width="820" height="369"}
 
-The plugin integrates the tracking scripts at the bottom of the page. Right now you can choose between the free and open source tracking software [Matomo](https://matomo.org/), [Fathom Analytics](https://usefathom.com/), [Plausible Analytics](https://plausible.io/), [Privatus Analytics](https://privatusanalytics.com/), and [Google Analytics](https://analytics.google.com).
+The plugin integrates the tracking scripts at the bottom of the page. Right now you can choose between the free and open source tracking software [Matomo](https://matomo.org/), [Fathom Analytics](https://usefathom.com/), [Plausible Analytics](https://plausible.io/), [Privatus Analytics](https://privatusanalytics.com/), [Lomen Analytics](https://lomenanalytics.com/?utm_source=typemill&utm_medium=directory&utm_campaign=launch-directories), and [Google Analytics](https://analytics.google.com).
 
 ## Matomo Analytics
 
@@ -32,6 +32,10 @@ If you do not want to self-host your own analytics software but still need a goo
 ## Privatus Analytics
 
 [Privatus Analytics](https://privatusanalytics.com/) is a cookieless analytics service. It sets no cookies, keeps no IP addresses and filters out bots. Add your site ID, which starts with `pa_`. You find it in Privatus Analytics under Site settings, Tracking. You can also choose the extra tracking to load: time on page, outbound links and downloads, Web Vitals, click maps and on-site surveys. There is a free plan with 10,000 events a month.
+
+## Lomen Analytics
+
+[Lomen Analytics](https://lomenanalytics.com/?utm_source=typemill&utm_medium=directory&utm_campaign=launch-directories) is a hosted web analytics service that sets no cookies and never stores IP addresses. Add your site ID: the `data-site-id` value in the snippet you get when you add your site in Lomen. You need a Lomen account. It is free during the public beta, and paid plans will follow.
 
 ## Google Analytics
 

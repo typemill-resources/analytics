@@ -1,6 +1,6 @@
 name: Analytics
 version: 2.3.0
-description: Integrate Matomo, Fathom, Plausible, Privatus Analytics or Google Analytics into your website.
+description: Integrate Matomo, Fathom, Plausible, Privatus Analytics, Lomen Analytics or Google Analytics into your website.
 author: Trendschau
 homepage: http://typemill.net
 repo: https://github.com/typemill-resources/analytics
@@ -27,6 +27,7 @@ forms:
         fathom: Fathom
         plausible: Plausible
         privatus: Privatus Analytics
+        lomen: Lomen Analytics
 
     matomo:
       type: fieldset
@@ -125,6 +126,17 @@ forms:
           type: checkbox
           label: "Surveys"
           checkboxlabel: "Show on-site surveys"
+
+    lomen:
+      type: fieldset
+      legend: "Lomen Analytics"
+      fields:
+
+        lomen_id:
+          type: text
+          label: "Lomen Analytics Site ID"
+          placeholder: 'your-site-id'
+          description: "The data-site-id value in the snippet you get when you add your site in Lomen."
 
     google:
       type: fieldset
