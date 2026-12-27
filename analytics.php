@@ -77,6 +77,16 @@ class Analytics extends Plugin
 					)));
 				}
 			}
+			elseif($analyticSettings['tool'] == 'lomen')
+			{
+				$lomenId = isset($analyticSettings['lomen_id']) ? trim($analyticSettings['lomen_id']) : '';
+
+				# only print the script for a valid site id
+				if(preg_match('/^[\w-]{1,64}$/D', $lomenId))
+				{
+					$this->addInlineJS($twig->fetch('/lomenanalytics.twig', array('lomen_id' => $lomenId)));
+				}
+			}
 		}
 	}
 
@@ -124,6 +134,10 @@ class Analytics extends Plugin
 			elseif($analyticSettings['tool'] == 'privatus')
 			{
 				$domains[] = 'https://privatusstats.com';
+			}
+			elseif($analyticSettings['tool'] == 'lomen')
+			{
+				$domains[] = 'https://lomenanalytics.com';
 			}
 		}
 

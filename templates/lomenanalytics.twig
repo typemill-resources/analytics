@@ -1,0 +1,4 @@
+(function(){
+	var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+	g.defer=true; g.src="https://lomenanalytics.com/api/public/track.js"; g.setAttribute("data-site-id", "{{ lomen_id|e('js') }}"); s.parentNode.insertBefore(g,s);
+})();
